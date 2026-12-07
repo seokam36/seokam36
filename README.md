@@ -14,8 +14,8 @@ Java와 Spring Boot로 기능을 만들고, 배포하고, 문제의 원인을 �
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,react,aws,docker,nginx,githubactions&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,react,aws,docker,nginx,githubactions&theme=light" height="40" alt="Java, Spring, MySQL, PostgreSQL, Redis, React, AWS, Docker, nginx, GitHub Actions" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Creact%2Caws%2Cdocker%2Cnginx%2Cgithubactions&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Cpostgres%2Credis%2Creact%2Caws%2Cdocker%2Cnginx%2Cgithubactions&theme=light" height="40" alt="Java, Spring, MySQL, PostgreSQL, Redis, React, AWS, Docker, nginx, GitHub Actions" />
 </picture>
 
 <br />
