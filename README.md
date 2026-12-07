@@ -1,31 +1,52 @@
-<div align="center">
+# 주석암
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Backend%20Developer&fontSize=48&animation=fadeIn" alt="Backend Developer" />
+**Backend Developer**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Hi,+I'm+seokam36;Java+%26+Spring+Boot;Build,+Deploy,+Improve" alt="Java & Spring Boot" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&width=500&height=40&vCenter=true&lines=GET+/api/about-me;200+OK;Build.+Operate.+Reduce.&color=E6EDF3" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&width=500&height=40&vCenter=true&lines=GET+/api/about-me;200+OK;Build.+Operate.+Reduce.&color=24292F" alt="Build. Operate. Reduce." />
+</picture>
 
-</div>
+Java와 Spring Boot로 기능을 만들고, 배포하고, 문제의 원인을 찾아 개선합니다.
 
-## About Me
-Java와 Spring Boot를 중심으로 공부하는 백엔드 개발자입니다.
+<br />
 
-## Tech Stack
-**Backend**
+## Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,redis" alt="Java, Spring, PostgreSQL, Redis" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,react,aws,docker,nginx,githubactions&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,react,aws,docker,nginx,githubactions&theme=light" height="40" alt="Java, Spring, MySQL, PostgreSQL, Redis, React, AWS, Docker, nginx, GitHub Actions" />
+</picture>
 
-**Infra**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions" alt="AWS, Docker, nginx, GitHub Actions" />
+<br />
 
 ## Projects
 
+### FINK
+<sub>진행중</sub>
+
+`Spring Boot` `PostgreSQL`
+
+<br />
+
 ### [Kampus](https://github.com/seokam36/board-vibe-coding)
-외국인 유학생을 위한 학교별 커뮤니티 (웹·안드로이드) | 1인 프로젝트, Claude Code 활용
+<sub>2026.11 ~ 2026.12 · 개인 프로젝트 · AI 에이전트 활용</sub>
 
-- 입학허가서 사진을 판독해 유학생 인증을 자동 승인하고, 애매하면 관리자가 심사
-- 비자 후기 통계와 비자 일정 푸시 알림, 중고거래, AI 챗봇 제공
-- GitHub Actions로 테스트와 이미지 빌드를 자동화하고 AWS EC2에 배포
-- 부하 테스트로 nginx 연결 병목을 찾아 개선 (동시 사용자 160명 기준 p95 6초 → 16ms)
+외국인 유학생을 위한 학교별 커뮤니티
 
-`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Flutter` `Docker` `AWS`
+- 허가서 인증, 비자 일정 푸시, 중고거래, AI 챗봇
+- 부하 테스트로 연결 병목 개선: 160명 기준 p95 **6초 → 0.016초**
+
+`Spring Boot` `PostgreSQL` `Redis` `Flutter` `AWS`
+
+<br />
+
+### Oncare Schedule
+<sub>2026.09 ~ 2026.10 · 4인 팀 · 조장</sub>
+
+방문요양센터 요양보호사 자동 배정·대체자 추천 시스템
+
+- 배정 필수조건 필터, 묶음 배정, 실시간 채팅 개발
+- LLM 추천을 규칙 기반으로 전환: 조건 위반 **75.5% → 0%**, 응답 **3.78초 → 0.12초**
+
+`Spring Boot` `JPA` `MySQL` `Redis` `WebSocket`
