@@ -6,7 +6,7 @@
 
 ## Projects
 
-<img src="./assets/terminal-fink.svg" width="100%" alt="FINK, 진행중. Spring Boot, PostgreSQL" />
+<a href="https://github.com/hyeon9654/regular-project-2"><img src="./assets/terminal-fink.svg" width="100%" alt="FINK, 진행중. Spring Boot, PostgreSQL" /></a>
 
 <a href="https://github.com/seokam36/board-vibe-coding"><img src="./assets/terminal-kampus-v2.svg" width="100%" alt="Kampus, 외국인 유학생을 위한 학교별 커뮤니티. 바이브 코딩으로 개발, GitHub Actions와 Docker로 AWS EC2에 배포, 부하 테스트로 병목 개선. 동시 사용자 320명에서 초당 처리 요청 104건에서 317건으로 개선" /></a>
 
